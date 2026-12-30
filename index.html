@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Invitación de boda de Celia y Alex - 25 de Agosto de 2027"
+    />
+    <title>Celia & Alex | Nuestra Boda</title>
+
+    <!-- Google Fonts: Cormorant Garamond (títulos), Jost (cuerpo), Great Vibes (script) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Iconos (FontAwesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- ============================================
+         PANTALLA DE BIENVENIDA (COVER)
+         ============================================ -->
+    <div id="cover" class="cover">
+      <div class="cover-content">
+        <p class="cover-script">¡Ya lo decidimos, nos casamos!</p>
+        <h1 class="cover-names">Celia <span class="ampersand">&</span> Alex</h1>
+        <p class="cover-date">25 · 08 · 2027</p>
+        <button id="enterBtn" class="cover-btn">
+          <span>Abrir Invitación</span>
+          <i class="fa-solid fa-envelope-open"></i>
+        </button>
+        <!--  <p class="cover-hint">🔊 Se recomienda activar el sonido</p> -->
+      </div>
+    </div>
+
+    <!-- ============================================
+         BOTONES FLOTANTES (Música + Modo Oscuro)
+         ============================================ -->
+    <button id="themeToggle" class="theme-btn" aria-label="Cambiar tema">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+    <button
+      id="musicToggle"
+      class="music-btn"
+      aria-label="Reproducir o pausar música"
+    >
+      <i class="fa-solid fa-music"></i>
+    </button>
+    <!-- Audio de fondo (coloca tu archivo en assets/musica.mp3) -->
+    <audio id="bgMusic" loop>
+      <source src="assets/musica.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <header class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content fade-in">
+        <p class="hero-script">Nos casamos</p>
+        <h1 class="hero-names">Celia <span class="ampersand">&</span> Alex</h1>
+        <p class="hero-date">25 de Agosto de 2027 · 10:00 AM</p>
+        <p class="hero-location">Bayamo, Cuba</p>
+        <a href="#countdown" class="scroll-down">
+          <span>Descubre más</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============================================
+             CUENTA REGRESIVA
+             ============================================ -->
+      <section id="countdown" class="section countdown-section">
+        <p class="section-script fade-in">Falta muy poco para</p>
+        <h2 class="section-title fade-in">Nuestro Gran Día</h2>
+        <div class="countdown-container fade-in">
+          <div class="countdown-item">
+            <span id="days">00</span>
+            <p>Días</p>
+          </div>
+          <div class="countdown-item">
+            <span id="hours">00</span>
+            <p>Horas</p>
+          </div>
+          <div class="countdown-item">
+            <span id="minutes">00</span>
+            <p>Minutos</p>
+          </div>
+          <div class="countdown-item">
+            <span id="seconds">00</span>
+            <p>Segundos</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+             NUESTRA HISTORIA
+             ============================================ -->
+      <section class="section story-section">
+        <p class="section-script fade-in">Nuestra historia</p>
+        <h2 class="section-title fade-in">Un amor que crece</h2>
+        <div class="story-content fade-in">
+          <p>
+            Lo que comenzó como un encuentro casual se transformó en la certeza
+            de que habíamos encontrado a la persona con quien queremos construir
+            el resto de nuestras vidas.
+          </p>
+          <p>
+            Después de años compartiendo sueños, risas y momentos inolvidables,
+            estamos listos para dar el siguiente paso y celebrar nuestro amor
+            junto a las personas que más queremos.
+          </p>
+          <p class="story-signature">
+            Con todo nuestro amor,<br /><span>Celia & Alex</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ============================================
+             CRONOGRAMA
+             ============================================ -->
+      <section id="cronograma" class="section timeline-section">
+        <p class="section-script fade-in">Celebración</p>
+        <h2 class="section-title fade-in">Itinerario del Día</h2>
+        <div class="timeline">
+          <div class="timeline-item fade-in">
+            <div class="timeline-icon"><i class="fa-solid fa-church"></i></div>
+            <div class="timeline-content">
+              <h3>10:00 AM</h3>
+              <p>Ceremonia Cristiana</p>
+              <span class="timeline-location"
+                >Catedral de San Salvador, Bayamo</span
+              >
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-icon">
+              <i class="fa-solid fa-champagne-glasses"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>12:00 PM</h3>
+              <p>Recepción y Brindis</p>
+              <span class="timeline-location"
+                >Jardines del Salón de Eventos</span
+              >
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-icon">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="timeline-content">
+              <h3>02:00 PM</h3>
+              <p>Almuerzo de Celebración</p>
+              <span class="timeline-location">Salón de Eventos El Bayamés</span>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-icon"><i class="fa-solid fa-music"></i></div>
+            <div class="timeline-content">
+              <h3>05:00 PM</h3>
+              <p>Fiesta y Baile</p>
+              <span class="timeline-location"
+                >¡A celebrar hasta el amanecer!</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+             CÓDIGO DE VESTIMENTA (DRESS CODE)
+             ============================================ -->
+      <section id="dresscode" class="section dresscode-section">
+        <p class="section-script fade-in">Etiqueta</p>
+        <h2 class="section-title fade-in">Código de Vestimenta</h2>
+        <p class="dresscode-intro fade-in">
+          Formal / Elegante. Queremos que te sientas increíble junto a nosotros.
+        </p>
+
+        <div class="dresscode-grid fade-in">
+          <!-- PALETA CABALLEROS -->
+          <div class="dresscode-card">
+            <i class="fa-solid fa-user-tie dresscode-icon"></i>
+            <h3>Caballeros</h3>
+            <p class="dresscode-subtitle">Traje formal o guayabera elegante</p>
+            <div class="color-palette">
+              <div class="color-item">
+                <span
+                  class="color-swatch"
+                  style="background-color: #5e5d5d"
+                  title="#5e5d5d - Gris Oscuro"
+                ></span>
+                <small>Gris</small>
+              </div>
+              <div class="color-item">
+                <span
+                  class="color-swatch"
+                  style="background-color: #830505"
+                  title="#830505 - Vino Tinto"
+                ></span>
+                <small>Vino</small>
+              </div>
+              <div class="color-item">
+                <span
+                  class="color-swatch"
+                  style="background-color: #dcdcdc"
+                  title="#dcdcdc - Gris Perla"
+                ></span>
+                <small>Perla</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- PALETA DAMAS -->
+          <div class="dresscode-card">
+            <i class="fa-solid fa-person-dress dresscode-icon"></i>
+            <h3>Damas</h3>
+            <p class="dresscode-subtitle">Vestido largo o coctel</p>
+            <div class="color-palette">
+              <div class="color-item">
+                <span
+                  class="color-swatch"
+                  style="background-color: #f5367e"
+                  title="#f5367e - Rosa Vibrante"
+                ></span>
+                <small>Rosa</small>
+              </div>
+              <div class="color-item">
+                <span
+                  class="color-swatch"
+                  style="background-color: #111111"
+                  title="#111111 - Negro"
+                ></span>
+                <small>Negro</small>
+              </div>
+              <div class="color-item">
+                <span
+                  class="color-swatch"
+                  style="background-color: #830505"
+                  title="#830505 - Vino Tinto"
+                ></span>
+                <small>Vino</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RESTRICCIONES -->
+        <div class="dresscode-restrictions fade-in">
+          <div class="restriction-item">
+            <span
+              class="restriction-swatch"
+              style="background-color: #ffffff"
+            ></span>
+            <p><strong>Blanco</strong> — Reservado para la novia</p>
+          </div>
+          <div class="restriction-item">
+            <span
+              class="restriction-swatch"
+              style="background-color: #020543"
+            ></span>
+            <p><strong>Azul Noche</strong> — Reservado para el novio</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================
+             UBICACIÓN
+             ============================================ -->
+      <section id="ubicacion" class="section location-section">
+        <p class="section-script fade-in">¿Dónde?</p>
+        <h2 class="section-title fade-in">Ubicación</h2>
+        <p class="location-text fade-in">
+          Salón de Eventos El Bayamés<br />Bayamo, Granma, Cuba
+        </p>
+
+        <div class="map-container fade-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3644.8!2d-76.64!3d20.38!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjDCsDIyJzQ4LjAiTiA3NsKwMzgnMjQuMCJX!5e0!3m2!1ses!2scu!4v1600000000000!5m2!1ses!2scu"
+            width="100%"
+            height="100%"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de ubicación en Bayamo"
+          >
+          </iframe>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=Bayamo+Cuba"
+          target="_blank"
+          class="btn btn-primary fade-in"
+        >
+          <i class="fa-solid fa-location-dot"></i> Cómo llegar
+        </a>
+      </section>
+
+      <!-- ============================================
+             CONFIRMACIÓN DE ASISTENCIA (RSVP)
+             ============================================ -->
+      <section id="rsvp" class="section rsvp-section">
+        <p class="section-script fade-in">Te esperamos</p>
+        <h2 class="section-title fade-in">Confirma tu Asistencia</h2>
+        <p class="rsvp-text fade-in">
+          Por favor, confirma antes del
+          <strong>1 de Agosto de 2027</strong> para preparar todo con mucho
+          amor.
+        </p>
+
+        <form id="rsvpForm" class="rsvp-form fade-in">
+          <!-- NOMBRE -->
+          <fieldset class="campo">
+            <label for="nombre" class="campo__etiqueta">Nombre completo</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              required
+              placeholder="Ej: María Pérez"
+            />
+          </fieldset>
+
+          <!-- ASISTENCIA (Respuesta rápida) -->
+          <fieldset class="campo campo--grupo">
+            <legend class="campo__etiqueta">¿Podrás asistir?</legend>
+            <div class="opciones">
+              <label class="opcion">
+                <input type="radio" name="asistencia" value="si" checked />
+                <span class="opcion__texto">Sí, allí estaré ✨</span>
+              </label>
+              <label class="opcion">
+                <input type="radio" name="asistencia" value="no" />
+                <span class="opcion__texto">No podré asistir 😢</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- ACOMPAÑANTE -->
+          <fieldset class="campo campo--grupo">
+            <legend class="campo__etiqueta">¿Asistirás con acompañante?</legend>
+            <div class="opciones">
+              <label class="opcion">
+                <input
+                  type="radio"
+                  name="acompanante"
+                  value="si"
+                  class="js-radio-acompanante"
+                />
+                <span class="opcion__texto">Sí</span>
+              </label>
+              <label class="opcion">
+                <input
+                  type="radio"
+                  name="acompanante"
+                  value="no"
+                  checked
+                  class="js-radio-acompanante"
+                />
+                <span class="opcion__texto">No</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- NÚMERO DE PERSONAS (Se le agregó el ID "seccion-invitados") -->
+          <fieldset id="seccion-invitados" class="campo campo--grupo">
+            <legend class="campo__etiqueta">¿Cuántos serán?</legend>
+            <div class="opciones opciones--grid">
+              <label class="opcion">
+                <input type="radio" name="invitados" value="1" checked />
+                <span class="opcion__texto">1</span>
+              </label>
+              <label class="opcion">
+                <input type="radio" name="invitados" value="2" />
+                <span class="opcion__texto">2</span>
+              </label>
+              <label class="opcion">
+                <input type="radio" name="invitados" value="3" />
+                <span class="opcion__texto">3</span>
+              </label>
+              <label class="opcion">
+                <input type="radio" name="invitados" value="4" />
+                <span class="opcion__texto">4</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- MENSAJE OPCIONAL -->
+          <fieldset class="campo">
+            <label for="mensaje" class="campo__etiqueta"
+              >Mensaje para los novios (opcional)</label
+            >
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="3"
+              placeholder="Ej: ¡Estoy muy emocionado de celebrar con ustedes!"
+            ></textarea>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-brands fa-whatsapp"></i> Enviar confirmación
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+      <p class="footer-script">Con amor,</p>
+      <p class="footer-names">Celia & Alex</p>
+      <p class="footer-year">25 · 08 · 2027</p>
+    </footer>
+
+    <!-- Script principal -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
